@@ -1,0 +1,38 @@
+{
+  "name": "@bandzontour/mcp",
+  "version": "1.0.0",
+  "mcpName": "io.github.chopiou/bandz-on-tour",
+  "description": "Stdio bridge for the Bandz On Tour MCP server (Streamable HTTP + OAuth 2.1) — tour & production management for music bands.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "bandz-mcp": "./bin/bandz-mcp.mjs"
+  },
+  "files": [
+    "bin",
+    "SKILL.md",
+    "GEMINI.md",
+    "gemini-extension.json",
+    "README.md",
+    "server.json",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "bandz",
+    "band",
+    "tour",
+    "rider",
+    "stageplot",
+    "setlist"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Chopiou/bandz-mcp"
+  },
+  "homepage": "https://app.bandzontour.com"
+}

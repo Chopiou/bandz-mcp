@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.chopiou/bandz-on-tour",
+  "title": "Bandz On Tour",
+  "description": "Tour & production management for music bands: shows, day sheets, riders, 3D stage plots & setlists.",
+  "repository": {
+    "url": "https://github.com/Chopiou/bandz-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.bandzontour.com/mcp"
+    }
+  ]
+}

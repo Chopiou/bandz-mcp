@@ -1,0 +1,11 @@
+{
+  "name": "bandz-on-tour",
+  "version": "1.0.0",
+  "description": "Bandz On Tour — tour & production management for music bands (shows, day sheets, riders, 3D stage plots, setlists, advancing, team & travel).",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "bandz-on-tour": {
+      "httpUrl": "https://app.bandzontour.com/mcp"
+    }
+  }
+}
