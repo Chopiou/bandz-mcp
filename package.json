@@ -1,7 +1,7 @@
 {
   "name": "@bandzontour/mcp",
   "version": "1.0.0",
-  "mcpName": "io.github.chopiou/bandz-on-tour",
+  "mcpName": "io.github.Chopiou/bandz-on-tour",
   "description": "Stdio bridge for the Bandz On Tour MCP server (Streamable HTTP + OAuth 2.1) — tour & production management for music bands.",
   "license": "MIT",
   "type": "module",

@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.chopiou/bandz-on-tour",
+  "name": "io.github.Chopiou/bandz-on-tour",
   "title": "Bandz On Tour",
   "description": "Tour & production management for music bands: shows, day sheets, riders, 3D stage plots & setlists.",
   "repository": {
